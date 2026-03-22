@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учнівське Самоврядування</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">Учнівське Самоврядування</a>
+      <nav>
+        <a href="#about">Про нас</a>
+        <a href="#programs">Програми</a>
+        <a href="#news">Новини</a>
+        <a href="#team">Команда</a>
+        <a href="#join">Долучитися</a>
+      </nav>
+      <a href="#contact" class="btn btn-blue">Зв'язатися</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <h1 class="hero-headline">Твій голос має значення</h1>
+        <p class="hero-sub">Ми допомагаємо учням впливати на своє навчання, розвивати лідерські якості та створювати зміни у своїх школах і громадах.</p>
+        <div class="hero-ctas">
+          <a href="#join" class="btn btn-blue-hero">Долучитися</a>
+          <a href="#about" class="btn btn-outline-white">Дізнатися більше</a>
+        </div>
+      </div>
+      <img class="hero-image"
+        src="https://images.unsplash.com/photo-1562428580-33e2cc141402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080"
+        alt="Учні">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about-section">
+    <div class="section-inner">
+      <div class="section-top">
+        <span class="badge">Про нас</span>
+        <h2 class="section-headline">Ми формуємо лідерів майбутнього</h2>
+        <p class="section-desc">Учнівське самоврядування — це платформа, яка об'єднує активних учнів з усієї України. Ми віримо, що кожен молодий голос має силу змінювати світ навколо себе.</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <i data-lucide="users" class="stat-icon"></i>
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Учнів</span>
+        </div>
+        <div class="stat-card">
+          <i data-lucide="school" class="stat-icon"></i>
+          <span class="stat-num">25</span>
+          <span class="stat-label">Шкіл</span>
+        </div>
+        <div class="stat-card">
+          <i data-lucide="rocket" class="stat-icon"></i>
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Проєктів</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="section programs-section">
+    <div class="section-inner">
+      <div class="section-top">
+        <span class="badge">Наші програми</span>
+        <h2 class="section-headline">Програми та ініціативи</h2>
+      </div>
+      <div class="cards-row">
+        <div class="card">
+          <img class="card-image"
+            src="https://images.unsplash.com/photo-1660795591577-e0876f773357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Школа лідерства">
+          <div class="card-content">
+            <h3 class="card-title">Школа лідерства</h3>
+            <p class="card-desc">Інтенсивна програма розвитку лідерських навичок для учнів старших класів. Тренінги, воркшопи та менторство.</p>
+            <a href="#" class="card-link">Детальніше <i data-lucide="arrow-right" class="card-link-icon"></i></a>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-image"
+            src="https://images.unsplash.com/photo-1723595919212-8b85c4ab0a55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Екологічні ініціативи">
+          <div class="card-content">
+            <h3 class="card-title">Екологічні ініціативи</h3>
+            <p class="card-desc">Проєкти з охорони довкілля, озеленення шкільних територій та впровадження екологічних практик у повсякденне життя.</p>
+            <a href="#" class="card-link">Детальніше <i data-lucide="arrow-right" class="card-link-icon"></i></a>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-image"
+            src="https://images.unsplash.com/photo-1673416484698-2f40d8b3d771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Культурні проєкти">
+          <div class="card-content">
+            <h3 class="card-title">Культурні проєкти</h3>
+            <p class="card-desc">Організація культурних подій, фестивалів, виставок та творчих конкурсів, що розкривають таланти учнів.</p>
+            <a href="#" class="card-link">Детальніше <i data-lucide="arrow-right" class="card-link-icon"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="news-section">
+    <div class="section-inner">
+      <div class="news-header">
+        <span class="badge-pill">Новини та події</span>
+        <h2 class="large-headline">Останні новини</h2>
+      </div>
+      <div class="cards-row">
+        <div class="news-card">
+          <img class="news-card-image"
+            src="https://images.unsplash.com/photo-1719159381990-f1dd52d2c733?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Конференція">
+          <div class="news-card-content">
+            <span class="news-date">15 березня 2026</span>
+            <h3 class="news-title">Підсумки конференції учнівського самоврядування</h3>
+            <p class="news-desc">Понад 200 учнів взяли участь у щорічній конференції, де обговорили плани на новий навчальний рік.</p>
+            <a href="#" class="news-link">Читати далі →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <img class="news-card-image"
+            src="https://images.unsplash.com/photo-1758599668924-02f56a9aacc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Екоакція">
+          <div class="news-card-content">
+            <span class="news-date">8 березня 2026</span>
+            <h3 class="news-title">Екологічна акція «Чисте місто» зібрала 150 волонтерів</h3>
+            <p class="news-desc">Учні з 15 шкіл району об'єдналися для прибирання парків та висадки дерев у рамках весняної екоініціативи.</p>
+            <a href="#" class="news-link">Читати далі →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <img class="news-card-image"
+            src="https://images.unsplash.com/photo-1757143090804-9a2ca72ebd34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+            alt="Дебати">
+          <div class="news-card-content">
+            <span class="news-date">1 березня 2026</span>
+            <h3 class="news-title">Дебатний турнір: учні змагалися у мистецтві аргументації</h3>
+            <p class="news-desc">Фінал районного дебатного турніру визначив найкращих ораторів серед учнів 9-11 класів з актуальних суспільних тем.</p>
+            <a href="#" class="news-link">Читати далі →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="team-section">
+    <div class="section-inner">
+      <div class="team-top">
+        <span class="badge-pill">Наша команда</span>
+        <h2 class="large-headline">Керівництво самоврядування</h2>
+        <p class="section-desc">Обрані представники учнів, які працюють над покращенням шкільного життя</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-member">
+          <img class="team-avatar"
+            src="https://ui-avatars.com/api/?name=%D0%9E%D0%BB%D0%B5%D0%BD%D0%B0+%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE&background=DBEAFE&color=2563EB&size=100"
+            alt="Олена Коваленко">
+          <span class="member-name">Олена Коваленко</span>
+          <span class="member-role">Голова самоврядування</span>
+          <p class="member-desc">Учениця 11 класу, організатор шкільних ініціатив та дебатних турнірів</p>
+        </div>
+        <div class="team-member">
+          <img class="team-avatar"
+            src="https://ui-avatars.com/api/?name=%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC+%D0%91%D0%BE%D0%BD%D0%B4%D0%B0%D1%80%D0%B5%D0%BD%D0%BA%D0%BE&background=DBEAFE&color=2563EB&size=100"
+            alt="Максим Бондаренко">
+          <span class="member-name">Максим Бондаренко</span>
+          <span class="member-role">Заступник голови</span>
+          <p class="member-desc">Учень 10 класу, координатор волонтерських програм та соціальних проєктів</p>
+        </div>
+        <div class="team-member">
+          <img class="team-avatar"
+            src="https://ui-avatars.com/api/?name=%D0%90%D0%BD%D0%BD%D0%B0+%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE&background=DBEAFE&color=2563EB&size=100"
+            alt="Анна Шевченко">
+          <span class="member-name">Анна Шевченко</span>
+          <span class="member-role">Секретар</span>
+          <p class="member-desc">Учениця 10 класу, відповідальна за комунікацію та документацію</p>
+        </div>
+        <div class="team-member">
+          <img class="team-avatar"
+            src="https://ui-avatars.com/api/?name=%D0%90%D1%80%D1%82%D0%B5%D0%BC+%D0%9B%D0%B8%D1%82%D0%B2%D0%B8%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE&background=DBEAFE&color=2563EB&size=100"
+            alt="Артем Литвиненко">
+          <span class="member-name">Артем Литвиненко</span>
+          <span class="member-role">Голова медіа-комітету</span>
+          <p class="member-desc">Учень 9 класу, керує шкільними медіа та веде сторінки у соціальних мережах</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" class="cta-section">
+    <span class="cta-badge">Долучитися</span>
+    <h2 class="cta-headline">Готовий змінювати своє шкільне життя?</h2>
+    <p class="cta-subtext">Приєднуйся до учнівського самоврядування та стань частиною спільноти, яка робить школу кращою для кожного</p>
+    <div class="cta-btns">
+      <a href="#" class="btn btn-blue-lg">Подати заявку</a>
+      <a href="#contact" class="btn btn-outline-white-lg">Написати нам</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">Учнівське Самоврядування</a>
+          <p class="footer-tagline">Формуємо лідерів майбутнього через активну участь учнів у шкільному житті.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook" class="footer-social-icon"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram" class="footer-social-icon"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube" class="footer-social-icon"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Навігація</span>
+          <a href="#about">Про нас</a>
+          <a href="#programs">Програми</a>
+          <a href="#news">Новини</a>
+          <a href="#team">Команда</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Ресурси</span>
+          <a href="#">Документи</a>
+          <a href="#">Положення</a>
+          <a href="#">Звіти</a>
+          <a href="#">Галерея</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Контакти</span>
+          <p>samovryaduvannya@school.ua</p>
+          <p>Київський район, м. Харків</p>
+          <p>Пн-Пт: 9:00 - 16:00</p>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>© 2026 Учнівське Самоврядування Київського району м. Харкова. Усі права захищені.</p>
+        <p>Розроблено учнями для учнів</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
